@@ -3,13 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Vision Desk AI — Enterprise Safety & Intelligence Suite</title>
-    
+    <title>SafetyVision AI — AI-Powered Workplace Safety & Intelligence</title>
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    
+
     <!-- Chart.js -->
     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
     <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
@@ -21,8 +21,10 @@
         <div class="auth-card">
             <div class="auth-header">
                 <div class="auth-brand-logo"><i class="fa-solid fa-shield-halved"></i></div>
-                <h1>Vision Desk <span>AI</span></h1>
-                <p id="login-subtext">Enterprise Workplace Safety & Visual Intelligence</p>
+                <h1>SafetyVision <span>AI</span></h1>
+                <p id="login-subtext">
+                    AI-powered safety monitoring that helps identify workplace hazards and PPE violations, supporting safer construction sites, factories, and offices.
+                </p>
                 <p id="signup-subtext" style="display:none;">Register enterprise credentials</p>
             </div>
 
@@ -67,14 +69,14 @@
 
     <!-- ================= ENTERPRISE APPLICATION ================= -->
     <div id="upload-section" class="app-layout" style="display: none;">
-        
+
         <!-- SIDEBAR -->
         <aside class="sidebar">
             <div class="sidebar-brand">
                 <div class="brand-icon"><i class="fa-solid fa-shield-halved"></i></div>
                 <div>
-                    <h2>Vision Desk <span>AI</span></h2>
-                    <span class="sub-tag">Compliance OS</span>
+                    <h2>SafetyVision <span>AI</span></h2>
+                    <span class="sub-tag">Workplace Safety Intelligence</span>
                 </div>
             </div>
 
@@ -314,7 +316,7 @@
                             <h3><i class="fa-solid fa-display"></i> Visual Stage & Detection Telemetry</h3>
                             <span class="badge" id="previewBadge">Awaiting Feed</span>
                         </div>
-                        
+
                         <div class="preview-stage" id="previewStage">
                             <div class="placeholder-content">
                                 <i class="fa-solid fa-eye-slash fa-2x"></i>
@@ -323,7 +325,7 @@
                             </div>
                             <video id="webcamFeed" autoplay playsinline muted style="display:none;width:100%;border-radius:10px;"></video>
                         </div>
-                        
+
                         <div id="detectionDetails" class="detections-chip-list mt-16"></div>
                     </div>
                 </div>
@@ -354,15 +356,15 @@
                         <div class="card-header">
                             <h3><i class="fa-solid fa-link"></i> Multimodal Correlation Engine</h3>
                         </div>
-                        
+
                         <label class="form-label">Observed Incident Detection</label>
                         <textarea id="correlationDetection" class="form-textarea" rows="3">Worker detected operating near heavy conveyor belt without protective helmet or high-visibility vest.</textarea>
-                        
+
                         <label class="form-label">Applicable Safety Policy Clause</label>
                         <textarea id="correlationRules" class="form-textarea" rows="3">Section 4.1: Mandatory Hard Hats & High-Vis Vests must be worn within 5 meters of active conveyor and fabrication lines.</textarea>
-                        
+
                         <button class="btn btn-primary mt-16" onclick="runCorrelation()"><i class="fa-solid fa-arrows-split-up-and-left"></i> Run Correlation Engine</button>
-                        
+
                         <pre id="correlationResult" class="result-box">// Correlation audit will appear here...</pre>
                     </div>
 
@@ -370,12 +372,12 @@
                         <div class="card-header">
                             <h3><i class="fa-solid fa-comments"></i> Safety Policy Knowledge Assistant</h3>
                         </div>
-                        
+
                         <label class="form-label">Ask Policy Compliance Assistant</label>
                         <textarea id="safetyQuestion" class="form-textarea" rows="4" placeholder="What are the mandatory fall protection and harness guidelines under Section 2.0?"></textarea>
-                        
+
                         <button class="btn btn-primary mt-16" onclick="askSafetyQuestion()"><i class="fa-solid fa-magnifying-glass"></i> Search Safety Knowledge Base</button>
-                        
+
                         <pre id="qaResult" class="result-box">// RAG grounded response with policy citations...</pre>
                     </div>
                 </div>
@@ -395,9 +397,9 @@
                     <div class="card-header">
                         <h3><i class="fa-solid fa-terminal"></i> Incident Investigation Command</h3>
                     </div>
-                    
+
                     <textarea id="investigationQuery" class="form-textarea" rows="3">A contractor sustained a fall near Scaffold Sector 4. Investigate violation history, tethering rules, and generate an incident compliance audit report.</textarea>
-                    
+
                     <button class="btn btn-primary mt-16" onclick="runInvestigation()"><i class="fa-solid fa-play"></i> Launch Multi-Agent Workflow</button>
 
                     <!-- LIVE AGENT GRAPH VISUALIZER -->
@@ -421,7 +423,7 @@
                             <span class="badge badge-critical" id="reviewBadge">Pending Human Sign-off</span>
                         </div>
                         <pre id="reportContent" class="report-box"></pre>
-                        
+
                         <div class="human-review-actions mt-16">
                             <button class="btn btn-success" onclick="approveInvestigation()"><i class="fa-solid fa-check"></i> Sign-off & Approve Audit Report</button>
                             <button class="btn btn-secondary" onclick="rejectInvestigation()"><i class="fa-solid fa-xmark"></i> Request Agent Re-Analysis</button>
